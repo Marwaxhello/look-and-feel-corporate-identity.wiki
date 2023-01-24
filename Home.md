@@ -2,10 +2,10 @@
 
 Bekijk `PAGES`:
 
-*
-*
-*
-*
+* [Analyseren](https://github.com/Marwaxhello/look-and-feel-corporate-identity/wiki/Analyseren)
+* [Ontwerpen](https://github.com/Marwaxhello/look-and-feel-corporate-identity/wiki/Ontwerpen)
+* [Bouwen](https://github.com/Marwaxhello/look-and-feel-corporate-identity/wiki/Bouwen)
+* [Test/Integreren](https://github.com/Marwaxhello/look-and-feel-corporate-identity/wiki/Testen---Integreren)
 
 <img src="https://user-images.githubusercontent.com/112861555/214008330-f846bd62-b4bd-4b2d-a4af-060e16dae217.jpg" width="550">
 
